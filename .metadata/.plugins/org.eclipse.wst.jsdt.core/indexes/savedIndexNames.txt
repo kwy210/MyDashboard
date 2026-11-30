@@ -1,0 +1,2 @@
+INDEX VERSION 1.4+C:\Users\dw5031\Documents\kwy\workspace\MyDashboard\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1833452205.index
