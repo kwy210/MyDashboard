@@ -17,11 +17,7 @@ public class MemberController extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
            
-    	
-    	MemberService memberService = null;
-    	String nextPage = null;
-    	
-        RequestDispatcher dispatcher = request.getRequestDispatcher(nextPage);
+        RequestDispatcher dispatcher = request.getRequestDispatcher("naxtPage");
         dispatcher.forward(request, response);
     }
 
