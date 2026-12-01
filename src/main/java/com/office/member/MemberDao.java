@@ -24,9 +24,12 @@ public class MemberDao implements DatabaseInfo{
 			
 			conn = DriverManager.getConnection(URL,USERNAME,PASSWORD);
 			
-			String sql = "insert into "
-					+ "tbl_admin(admin_id,admin_pw,admin_mail,admin_phone) "
-					+ "values(?, ?, ?, ?) ";
+			String sql = "SELECT"
+					+ " COUNT(*)  cnt "
+					+ "FROM "
+					+ 	"tbl_admin "
+					+ "WHERE "
+					+ "memId = ?";
 			
 			pstmt = conn.prepareStatement(sql);
 			
