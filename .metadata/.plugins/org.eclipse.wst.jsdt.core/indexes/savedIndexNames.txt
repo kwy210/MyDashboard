@@ -1,5 +1,0 @@
-INDEX VERSION 1.4+C:\Users\dw5031\Documents\kwy\workspace\web\pjt\MyDashboard\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
-1658539222.index
-38731650.index
-3905911265.index
-662195808.index
