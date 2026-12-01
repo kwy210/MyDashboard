@@ -8,7 +8,7 @@ import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
-@WebServlet("*.mem")
+@WebServlet("*.memo")
 public class MemoController extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 
@@ -23,7 +23,7 @@ public class MemoController extends HttpServlet {
 		String nextPage;
 
 		switch (command) {
-		case "/list.mem":
+		case "/list.memo":
 			MemoService memoService = new MemoService(new MemoDao());
 			memoService.listConfirm(request, response);
 			nextPage = "/memoList.jsp";
