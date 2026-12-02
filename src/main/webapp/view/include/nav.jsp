@@ -26,7 +26,7 @@
 			&nbsp;&nbsp; | &nbsp;&nbsp;
 			<a href = "${pageContext.request.contextPath}/list.memo">메모</a>
 			&nbsp;&nbsp; | &nbsp;&nbsp;
-			<a href = "${pageContext.request.contextPath}/"></a>
+			<a href = "${pageContext.request.contextPath}/todo.todo">TODO</a>
 		</c:otherwise>
    
    
