@@ -7,30 +7,32 @@
     
     <nav>
     
-    <div>
+    <div class="nav_wrap">
     <a href="<%= request.getContextPath() %>/">홈</a>
     &nbsp;&nbsp;
-    <a href="<%= request.getContextPath() %>/signup_form.mem">회원가입</a>
-    &nbsp;&nbsp;
-    <a href="<%= request.getContextPath() %>/signin_form.mem">로그인</a>
     
+   <c:choose>
+   
+   		<c:when test="${empty sessionScope.signinedAdminId}">
+   			&nbsp;&nbsp; | &nbsp;&nbsp;
+   			<a href="${pageContext.request.contextPath}/signup_form.mem">회원 가입</a>
+   			&nbsp;&nbsp; | &nbsp;&nbsp;
+   			<a href="${pageContext.request.contextPath}/signin_form.mem">로그인</a>
+   		</c:when>
+   
+   		<c:otherwise>
+   			&nbsp;&nbsp; | &nbsp;&nbsp;
+			<a href="${pageContext.request.contextPath}/signout_confirm.mem">로그아웃</a>
+			&nbsp;&nbsp; | &nbsp;&nbsp;
+			<a href = "${pageContext.request.contextPath}/list.memo">메모</a>
+			&nbsp;&nbsp; | &nbsp;&nbsp;
+			<a href = "${pageContext.request.contextPath}/"></a>
+		</c:otherwise>
+   
+   
+   </c:choose>
     
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+   
     
     
     </div>

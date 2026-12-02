@@ -1,11 +1,10 @@
 header {
-	border: 1px solid #dadada;
+    background: #173d33;
+    color: #fff;
 }
-
-header div.header_wrap {
-	width: 1000px;
-	height: 70px;
-	line-height: 70px;
-	text-align: center;
-	margin: 0 auto;
+.header_wrap {
+    max-width: 66rem;
+    margin: auto;
+    padding: 1.25rem 1rem;
 }
+.header_wrap h2 { margin: 0; letter-spacing: .04em; }

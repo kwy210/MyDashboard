@@ -7,6 +7,7 @@
 <jsp:include page="./view/include/title.jsp" />
 
 
+
 </head>
 <body>
 
@@ -18,7 +19,7 @@
 
  <section>
  
- 	<div>
+	<div class="section_wrap">
  		<h1> HOME PAGE </h1>
  	</div>
  

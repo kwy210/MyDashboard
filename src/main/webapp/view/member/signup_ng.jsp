@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <jsp:include page="../include/title.jsp" />
 
-<link href="./res/css/member/member.css" rel="stylesheet" type="text/css">
+<link href="<%= request.getContextPath() %>/res/css/member/member.css?v=2" rel="stylesheet" type="text/css">
 
 <jsp:include page="../include/member.jsp" />
 
