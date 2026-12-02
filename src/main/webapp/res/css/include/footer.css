@@ -1,0 +1,10 @@
+footer {
+    background: #e6efeb;
+    color: #40594f;
+    border-top: 1px solid #cfded6;
+}
+.footer_wrap {
+    padding: 1.5rem 1rem;
+    text-align: center;
+    font-size: .875rem;
+}
