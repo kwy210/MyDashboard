@@ -1,21 +1,42 @@
 package com.office.memo;
 
+import java.sql.SQLException;
 import java.util.List;
-
-import jakarta.servlet.http.HttpServletRequest;
-import jakarta.servlet.http.HttpServletResponse;
 
 public class MemoService {
 
-	private final MemoDao memoDao;
+    private final MemoDao memoDao;
 
-	public MemoService(MemoDao memoDao) {
-		this.memoDao = memoDao;
-	}
+    public MemoService(MemoDao memoDao) {
+        this.memoDao = memoDao;
+    }
 
-	public int listConfirm(HttpServletRequest request, HttpServletResponse response) {
-		List<MemoDto> memoList = memoDao.selectAllMemos();
-		request.setAttribute("memoList", memoList);
-		return 1;
-	}
+    public List<MemoDto> listMemos(String adminId) throws SQLException {
+        return memoDao.selectAllMemos(adminId);
+    }
+
+    public MemoDto getMemo(int memoNo, String adminId) throws SQLException {
+        return memoDao.selectMemo(memoNo, adminId);
+    }
+
+    public boolean saveMemo(String title, String content, String adminId) throws SQLException {
+        if (title == null || title.isBlank() || title.trim().length() > 200
+                || content == null || content.isBlank() || content.length() > 10000) {
+            return false;
+        }
+        return memoDao.insertMemo(new MemoDto(title.trim(), content), adminId) > 0;
+    }
+
+    public boolean updateMemo(int memoNo, String title, String content, String adminId)
+            throws SQLException {
+        if (memoNo <= 0 || title == null || title.isBlank() || title.trim().length() > 200
+                || content == null || content.isBlank() || content.length() > 10000) {
+            return false;
+        }
+        return memoDao.updateMemo(new MemoDto(title.trim(), content), memoNo, adminId) > 0;
+    }
+
+    public boolean deleteMemo(int memoNo, String adminId) throws SQLException {
+        return memoNo > 0 && memoDao.deleteMemo(memoNo, adminId) > 0;
+    }
 }
