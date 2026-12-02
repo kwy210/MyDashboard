@@ -1,0 +1,28 @@
+CREATE DATABASE IF NOT EXISTS db_member
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE db_member;
+
+CREATE TABLE IF NOT EXISTS tbl_admin (
+  admin_no INT NOT NULL AUTO_INCREMENT,
+  admin_id VARCHAR(100) NOT NULL,
+  admin_pw VARCHAR(255) NOT NULL,
+  admin_mail VARCHAR(255) NOT NULL,
+  admin_phone VARCHAR(30) NOT NULL,
+  admin_reg_date TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  admin_mod_date TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (admin_no),
+  UNIQUE KEY uq_tbl_admin_admin_id (admin_id)
+);
+
+CREATE TABLE IF NOT EXISTS tbl_memo (
+  memoNo INT NOT NULL AUTO_INCREMENT,
+  admin_id VARCHAR(100) NOT NULL,
+  memoTitle VARCHAR(200) NOT NULL,
+  memoContent TEXT NOT NULL,
+  memoRegDate TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+  memoModDate TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (memoNo),
+  KEY idx_tbl_memo_admin_id_memo_no (admin_id, memoNo)
+);

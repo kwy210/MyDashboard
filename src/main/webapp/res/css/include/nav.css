@@ -1,0 +1,18 @@
+nav {
+    background: #fff;
+    border-bottom: 1px solid #d5e2dd;
+}
+.nav_wrap {
+    max-width: 66rem;
+    margin: auto;
+    padding: .75rem 1rem;
+    line-height: 2;
+    color: #74877f;
+}
+.nav_wrap a {
+    display: inline-block;
+    padding: 0 .35rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+.nav_wrap a:hover { text-decoration: underline; }

@@ -1,0 +1,10 @@
+header {
+    background: #173d33;
+    color: #fff;
+}
+.header_wrap {
+    max-width: 66rem;
+    margin: auto;
+    padding: 1.25rem 1rem;
+}
+.header_wrap h2 { margin: 0; letter-spacing: .04em; }

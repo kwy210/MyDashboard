@@ -4,33 +4,28 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>MY DASHBOARD</title>
+<jsp:include page="./view/include/title.jsp" />
+
+
+
 </head>
 <body>
 
-<header>
-	<div class="header_wrap">
-		
-		<h2>
-		 	DASHBOARD
-		</h2>
-	
-	</div>
-	</header>
+<jsp:include page="./view/include/header.jsp" />
+
+<jsp:include page="./view/include/nav.jsp" />
+
+
 
  <section>
  
- 	<div>
+	<div class="section_wrap">
  		<h1> HOME PAGE </h1>
  	</div>
  
  </section>
 	
-<footer >
-	<div class="footer_wrap">
-		3명--> 2명 된건데 일단 만들어 봐야조	
-	</div>
-</footer>
+<jsp:include page="./view/include/footer.jsp" />
 	
 
 </body>

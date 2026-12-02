@@ -29,7 +29,7 @@ public class MemberDao implements DatabaseInfo{
 					+ "FROM "
 					+ 	"tbl_admin "
 					+ "WHERE "
-					+ "memId = ?";
+					+ "admin_id = ?";
 			
 			pstmt = conn.prepareStatement(sql);
 			

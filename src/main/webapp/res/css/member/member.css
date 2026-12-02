@@ -1,0 +1,22 @@
+.section_wrap { max-width: 32rem; }
+.section_wrap form { margin-top: 1.5rem; }
+.basic_input {
+    width: 100%;
+    padding: .85rem 1rem;
+    margin-bottom: .8rem;
+    border: 1px solid #98afa4;
+    border-radius: 6px;
+    font: inherit;
+}
+.basic_button {
+    padding: .75rem 1.1rem;
+    border: 1px solid #19604e;
+    border-radius: 6px;
+    background: #19604e;
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.basic_button[type="reset"] { background: white; color: #19604e; }
+.basic_button:hover { background: #104937; color: white; }
